@@ -12,7 +12,7 @@
   "license": "MIT",
   "dependencies": {
     "@node-rs/jsonwebtoken": "^0.2.0",
-    "autocannon": "^7.11.0",
+    "autocannon": "^9.0.0",
     "fast-jwt": "github:nearform/fast-jwt",
     "fastify": "^5.12.10"
   }
